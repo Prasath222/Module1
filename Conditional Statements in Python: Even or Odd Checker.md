@@ -12,9 +12,6 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-Name: Sachin G  
-Reg no: 26011448
-
 ```python
 a = int(input("Enter an integer: "))
 
